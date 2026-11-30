@@ -12,3 +12,12 @@ Daily Notes: 2026-11-30
 🎓DashBoard: [[Academia.components]]
 
 ---
+Introduction 500 words
+
+Literature Review
+
+Methodology
+- Method
+- Justification
+- strength and limitation
+- Data
