@@ -4,7 +4,6 @@ tags:
 aliases:
   - Timidus
   - Tim
-  - Timéo
   - 蒂姆
 Date: 2026-11-03
 Arc: VI-City of Tide
@@ -15,7 +14,7 @@ Tide: Profile
 **姓名**：Timothée（胆小鬼蒂姆）
 **性别**：男
 **出生年月**：
-**动物塑**：雪兔
+**动物塑**：赤狐
 **异能力**：测不出（实际上是极适合成为 AI 载体的体质）
 **人际关系**：
 
@@ -25,7 +24,7 @@ Tide: Profile
 
 # 外貌
 
-**基本设定**：身体柔弱，灰黑渐变的长发，浅灰色眼睛
+**基本设定**：身体柔弱，红色的长发，浅灰色眼睛
 
 **偏好着装**：
 
@@ -37,73 +36,32 @@ Tide: Profile
 
 **描述**：表面上非常会经营人脉，讨好上层贵族，被很多人看作一个可以利用的政治筹码，也因此被众生看不起。他最初参军只是想和众生一起过上好日子。
 
-# 雪兔
+# 赤狐
 
-## 为什么是雪兔
+## 习性
 
-雪兔（*Lepus timidus*），也叫山兔、欧亚雪兔，属于野兔，不是穴兔。我们比较过雪兔、北极兔和欧洲野兔三种，最后选了雪兔，因为三者里只有雪兔同时具备“会换一副样子”和“名字本身就是胆小”这两点。北极兔（*Lepus arcticus*）生活在加拿大北极圈和格陵兰，在最北的地方一年到头都是白的，不换装，而且常常几十上百只聚成一群，它靠固定不变和群体生存，这两点都和他相反。欧洲野兔（*Lepus europaeus*）是三者里体型最大、跑得最快的，春天的“拳击”和“像三月的野兔一样疯”都是它，形象偏向狂野、躁动和繁殖力，和一个终日惶恐、不渴求的人方向相反。
+赤狐（*Vulpes vulpes*）是分布最广、适应能力最强的狐狸，从荒野、农田到城市都能活下来。它活下来靠的不是力气，而是灵活和谨慎。赤狐的洞穴通常有好几个出口，一个被堵住了，还能从别处走。
 
-## 野兔与穴兔
+## 列那狐
 
-很多人觉得兔子暴躁，那主要是家兔。家兔来自穴兔，群居、打洞、有领地意识，养在家里会跺脚、咬人、护地盘。野兔属于另一个属（兔属 *Lepus*），独居、不打洞，遇到危险的第一反应是伏低不动，其次是逃跑，很少主动攻击。
+法国中世纪的《列那狐传奇》（*Roman de Renart*）里，狐狸列那屡屡被告到狮王诺布尔的宫廷，被判了死刑，站在绞架下面，还能靠一张嘴脱身，比如声称自己要去朝圣赎罪。他在一群比他强大的贵族中间周旋，靠口才和心眼活命。
 
-两者的生存策略完全不同。穴兔挖洞、成群住在地下，“狡兔三窟”说的其实是这种兔子。野兔不打洞，只在草地上刨一个浅浅的窝，叫卧穴（form），整天趴在里面，靠毛色和地面融为一体。穴兔遇险就钻回洞里，野兔没有洞可钻，只能依靠提前发现和逃跑。它的眼睛长在头的两侧，视野几乎是一整圈，只有鼻子正前方一小块盲区。真被发现时，欧洲野兔能跑到每小时七十公里左右，而且边跑边急转弯，甩开追兵。
-
-穴兔的幼崽生下来没毛、睁不开眼，要在洞里养很久。野兔的幼崽生下来就有毛、睁着眼，很快能自己活动。母兔会把几只小兔分散藏在不同地方，自己远远离开，每天只在黄昏回来一次喂奶。她这样做，是因为自己的气味和来回走动会把捕食者引过去，离得远反而是在保护它们。这是野兔属共有的习性，雪兔也一样。
-
-春天繁殖期，野兔会站起来用前爪对打，叫“拳击”。人们过去以为是公兔争偶，后来观察发现，大多是母兔在打退纠缠不休的公兔。所以野兔少见的“暴躁”，其实是在拒绝。
-
-## 雪兔的习性
-
-雪兔生活在高山和寒冷地区，每年换两次毛，夏天灰褐，冬天全白，整只兔子按季节变成另一副模样去融入环境。它的拉丁种名 *timidus* 就是“胆怯的”。
-
-雪兔换毛的时间不是看雪，而是看白天的长短，也就是按体内的日历走。近年雪下得晚、化得早，白色的雪兔常常蹲在褐色的地上，反而比平时更显眼，研究者把这叫“伪装错配”。它越是严格按自己那套规律去适应环境，在环境突然变了的时候就暴露得越彻底。
-
-## 性别
-
-古罗马的老普林尼等人记载过野兔“兼有两性”或“会改变性别”的说法，这种说法一直流传到中世纪的动物寓言里，十七世纪的英国学者托马斯·布朗还专门写文章辟谣。欧洲野兔真实的特殊之处是“重复妊娠”，母兔在怀孕后期还能再次受孕，肚子里同时怀着两批不同时期的胎儿。古人对野兔性别的困惑，可能部分来源于此。
-
-## 文化符号
-
-**月中之兔**。佛教《本生经》里，兔子、猴子、狐狸和水獭决定在斋日向一位饥饿的老人布施，别的动物都找到了食物，兔子只会吃草，拿不出东西，便纵身跳进火里，要把自己献给老人吃。老人其实是帝释天所化，火没有伤到兔子，帝释天把兔子的形象画在月亮上，让世人记住它的舍身。中国汉代以后有玉兔在月宫捣药的说法，是嫦娥的伴侣。
-
-**女巫的化身**。不列颠和爱尔兰的民间相信女巫会变成野兔。1662 年，苏格兰女子伊莎贝尔·高迪在受审时的供词里，就念出了变成野兔的咒语。很多故事讲猎人打伤一只野兔，第二天发现村里某个老妇身上有同样的伤。
-
-**不可食的圣兽**。凯撒在《高卢战记》里记载，不列颠人认为吃野兔是不合礼法的，养它们只为观赏。罗马史家卡西乌斯·狄奥记载，女王布狄卡出战前，从衣袍里放出一只野兔，看它往哪个方向跑来占卜胜负。
-
-**爱神的兽**。古希腊人眼里的野兔是繁殖力最旺盛的动物。希罗多德在《历史》第三卷里说，野兔是唯一能在怀孕时再次受孕的动物，因为它被所有动物追猎，神就让它生得特别多，才不至于灭绝。既然野兔代表旺盛的生育和情欲，它就被归到阿佛洛狄忒和厄洛斯名下。斐洛斯特拉托斯在《画记》里描写过一幅画，一群小爱神在苹果园里追逐一只野兔，他解释说野兔是献给阿佛洛狄忒的。古希腊陶瓶上也常画着把活野兔当作求爱礼物送人的场景，追捕野兔本身被当作追求所爱之人的比喻。
-
-**以弱胜强的机巧者**。非洲许多民间故事里，野兔是靠机智战胜大象、狮子的小动物，这些故事随着被贩卖的非洲人传到美洲，变成了“兔子兄弟”（Br'er Rabbit）。北美阿尔冈昆诸族的神话里，“大野兔”纳纳博佐是创世和带来文化的神灵，也是一个恶作剧者。
-
-网上常见“野兔是日耳曼春之女神厄俄斯特的圣兽”的说法，这个关联没有古代文献依据，是近代才出现的，所以不算进来。
+这部作品流传太广，法语里“狐狸”这个词因此从原来的 *goupil* 变成了主角的名字 *renard*。
 
 ## 参考
 
-- [European hare, Wikipedia](https://en.wikipedia.org/wiki/European_hare)
-- [Brown Hare Fact Sheet, The Mammal Society](https://www.mammal.org.uk/wp-content/uploads/2022/07/Brown-Hare-Fact-Sheet-v2.pdf)
-- [Why do hares box? Woodland Trust](https://woodlandtrust.org.uk/blog/2023/03/why-do-hares-box)
-- [Brown hare, Wildlife Online](https://www.wildlifeonline.me.uk/animals/species/brown-hare)
-- [Rabbit vs hare, BBC Wildlife](https://www.discoverwildlife.com/mammals/rabbit-vs-hare)
-- [What's the difference between rabbits and hares? Britannica](https://www.britannica.com/story/whats-the-difference-between-rabbits-and-hares)
-- [Leporidae, Animal Diversity Web](https://animaldiversity.org/accounts/leporidae/)
-- [Arctic hare, Wikipedia](https://en.wikipedia.org/wiki/Arctic_hare)
-- [Zimova et al. 2020, camouflage mismatch in mountain hares](https://umimpact.umt.edu/en/publications/lack-of-phenological-shift-leads-to-increased-camouflage-mismatch/)
-- [Altitude, latitude and climate zone as determinants of mountain hare coat colour change](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10542609/)
-- [Hare, The Medieval Bestiary](https://bestiary.ca/beasts/beastsource4725.htm)
-- [Consider the Hare, London Review of Books](https://lrb.co.uk/the-paper/v42/n13/katherine-rundell/consider-the-hare)
-- [Moon rabbit, Wikipedia](https://en.wikipedia.org/wiki/Moon_rabbit)
-- [The Hare in the Moon, The Story Museum](https://storymuseum.org.uk/1001-stories/the-hare-in-the-moon)
-- [The magical mythology of mad March hares, Country Life](https://countrylife.co.uk/?p=174713)
-- [The Legacy of the Trickster Hare, Scientific American](https://www.scientificamerican.com/blog/anthropology-in-practice/the-legacy-of-the-trickster/)
-- [Aphrodite Treasures, theoi.com](https://theoi.com/Olympios/AphroditeTreasures.html)
-- Herodotus, *Histories* III.108
-- Philostratus the Elder, *Imagines* I.6
+- [Red fox, Wikipedia](https://en.wikipedia.org/wiki/Red_fox)
+- [Fox, Wikipedia](https://en.wikipedia.org/wiki/Fox)
+- [Reynard the Fox, Britannica](https://www.britannica.com/topic/Reynard-the-Fox-literary-character)
+- [Reynard the Fox, Wikipedia](https://en.wikipedia.org/wiki/Reynard_the_Fox)
+- [Roman de Renart, Vikidia](https://fr.vikidia.org/wiki/Roman_de_Renart)
+- [Le Roman de Renart, 维基文库](https://fr.wikisource.org/wiki/Le_Roman_de_Renart/Texte_entier)
 
 # 背景故事
 
 ## 贫民窟
 
-和众生都是贫民窟出身的孤儿，在平民区的汽修店打工赚学费。身体柔弱但很聪明，前期很长一段时间都是被众生保护的那一个，像众生的附属品。小时候没人认真给他起名，大家叫他 Tim，因为他瘦小、总是一惊一乍，周围的孩子顺口叫他“胆小鬼蒂姆”（Timid Tim）。后来他觉得 Tim 太土，想要个更“洋气”的名字，就给自己改成了 Timéo。
+和众生都是贫民窟出身的孤儿，在平民区的汽修店打工赚学费。身体柔弱但很聪明，前期很长一段时间都是被众生保护的那一个，像众生的附属品。小时候没人认真给他起名，大家叫他 Tim，因为他瘦小、总是一惊一乍，周围的孩子顺口叫他“胆小鬼蒂姆”（Timid Tim）。
 
 ## 军校与上升
 
@@ -164,31 +122,17 @@ Tide: Profile
 
 **惊弓之鸟。** 《战国策》里，更羸不用箭，只拉一下空弦，一只大雁就掉了下来。他解释说，这只雁飞得慢、叫声悲，是因为旧伤没好、还在害怕，一听见弦响就拼命往高处飞，伤口裂开才掉下来。他的敏感来自旧伤，而他的反应永远是往高处飞。
 
-## 他和雪兔的相似
+## 他和赤狐的相似
 
-**没有洞，只有眼睛。** 穴兔靠洞保命，野兔没有洞，只能靠比别人更早发现危险活下来。他也一样，没有力量可以依靠，唯一的本钱就是察觉。
+**洞穴有好几个出口。** 赤狐从不把自己困在只有一条退路的地方，这对应他说话永远给自己留后路，从不把自己放在一个退不回来的位置上。
 
-**趴在地上和泥土融为一体。** 野兔白天伏在浅浅的卧穴里，靠毛色让自己看起来像地面的一部分。这对应他让自己显得无害、不起眼。
-
-**视野几乎一整圈，唯独鼻子正前方看不见。** 这可以读成他性格里的一个弱点，他能察觉四面八方的危险，却可能偏偏看不清离自己最近的东西。
-
-**离得远是为了保护。** 母野兔远离幼崽，是因为自己会把捕食者引过去。这对应一种很容易被误解的保护，他的保护在旁人看来可能像疏远。
-
-**“拳击”其实是拒绝。** 野兔少见的凶，是母兔打退纠缠的公兔，是防御，不是攻击。他即使发火，也是被逼出来的防卫。
-
-**随季节换毛，名字意思是“胆怯的”。** 雪兔随环境改变自己的颜色，对应他像水一样融进局势，而 *timidus* 这个名字本身就是他的底色。雪兔的伪装错配也给了他一个很精确的软肋，他越是严格按自己那套规律去适应环境，环境突然变了的时候就暴露得越彻底，他的警觉是对着他熟悉的那种危险校准的。
-
-**以弱胜强的机巧者。** 非洲和北美故事里，野兔是靠头脑不靠力气的小动物，对应他没法以力破万法，只能利用规则。
-
-**性别的模糊。** 古人相信野兔兼有两性或会变性，对应他柔弱、雌雄莫辨的男性形象。
+**在狮王的宫廷里靠嘴活命。** 列那面对的是比他强大得多的贵族，他没有力气，只有口才和心眼。他混迹贵族圈、在权贵之间周旋，也是这样活下来的。
 
 ## 名字
 
-一个贫民窟里长大的孤儿，名字只会来自收容他的人随手给的最普通的名字，或者周围孩子按他的样子起的外号，所以雪兔不能放在名字的字面上，只能藏在普通名字和外号之间。
+一个贫民窟里长大的孤儿，名字只会来自收容他的人随手给的最普通的名字，或者周围孩子按他的样子起的外号。
 
-Tim 是英语里最普通的男名之一。它和雪兔的联系在学名 *Lepus timidus* 里，*timidus* 就是“胆怯的”，一个身体弱、总是一惊一乍的小孩叫 Tim，周围的孩子几乎一定会顺口叫他 Timid Tim。要说明的是，Timothy 来自希腊语 *timē*（尊敬），和拉丁语 *timidus* 在词源上没有关系，两者只是发音撞在一起。
-
-Timéo 是法国很常见的男名，本身是 Timothée 的变体。*timeo* 在拉丁语里正好是“我害怕”，和 *timidus* 同出一个动词 *timere*（害怕）。最有名的出处是维吉尔《埃涅阿斯纪》里那句 “Timeo Danaos et dona ferentes”，意思是“我害怕希腊人，哪怕他们带着礼物来”，说的是特洛伊人在木马面前的警觉。这个名字表面上是一个普通孩子的名字，拼出来却是一句“我害怕”，而这句话最出名的语境恰好是对看似无害之物的戒心。
+Tim 是英语里最普通的男名之一，一个身体弱、总是一惊一乍的小孩叫 Tim，周围的孩子几乎一定会顺口叫他 Timid Tim。登记入伍时长官给他的 Timothée 是 Timothy 的法语形式，来自希腊语 *Timotheos*，由 *timē*（尊敬）和 *theos*（神）组成，意思是“敬神的人”，和拉丁语 *timidus*（胆怯的）在词源上没有关系，两者只是发音撞在一起。
 
 ## 启
 
@@ -226,4 +170,3 @@ Timothée 和赫尔墨斯只有部分相似，不能直接等同，原因在性�
 - [Hypervigilance, Wikipedia](https://en.wikipedia.org/wiki/Hypervigilance)
 - 《战国策·楚策四》更羸与魏王
 - [Timothy (given name), Wikipedia](https://en.wikipedia.com/wiki/Timothy_(name))
-- [Timeo, Ancestry](https://www.ancestry.com/first-name-meaning/timeo)
