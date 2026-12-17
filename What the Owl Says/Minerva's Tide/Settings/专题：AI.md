@@ -1,11 +1,23 @@
 ---
 tags:
   - Tide
-Arc: N-Minerva's Tide
-Tide: Setting
+Arc:
+  - N-Minerva's Tide
+Tide:
+  - Topic
+aliases:
+  - 设定：AI
 ---
+# AI
 
-# AI 是怎么诞生灵智的
+一具身体里住着谁，见[[设定：二 精神与载体#迁徙与机械载体|迁徙与机械载体]]。这里接着问，城里先后有过哪些会做梦的机器？
+
+## AI 是怎么诞生灵智的
+
+[[第五章 旧日的洪水穿过时光的门]] · [[帝王的女儿]] · [[第六章 潮汐城]]
+
+我们最初从帝秦倒推，人类把一个真正的人放进机器里，才有了会做梦的 AI。帝姬恰好逼我们重问这件事。倘若一面镜子丢下的残片也能被养成一个孩子，那么「每一位 AI 都融合了活人」仍是早期技术的解释，能否概括所有后来者还不清楚。精神独立于肉身的世界里，大脑、载体与精神从哪里来是三个问题。以下保留旧技术说明。
+
 
 单纯的机械数据有思维能力，但没有梦境，也没有精神力，因为精神来源于大脑。潮汐城的 AI 之所以能思考，是因为里面融合了一个真正的人。
 
@@ -19,7 +31,7 @@ Tide: Setting
 
 最初的计划是把所有人批量赛博飞升、机械永恒。AI 没有大脑，就不会产生精神力，也就不会制造灾难。真正造出来之后，人们发现 AI 能力太强，害怕了，计划被放弃。AI 从此处在一个既被利用又被依靠的尴尬位置。潮汐城的总控就是一个 AI。
 
-东方基地（三大基地之一）第一个被拿去做 AI 的是“秦”，一位老派将军，即后来的 AI 帝秦。他的妻子 AI 青龙现在也已经失去名字（具体待定）。
+东方基地（三大基地之一）第一个被拿去做 AI 的是“秦”，一位老派将军，即后来的 AI 帝秦。他的爱人是[[莲花龙王|万莲生]]。青龙为原案代号，万莲生是否成为 AI 仍须另定。
 
 ## AI 角色要讨论的问题
 
@@ -60,3 +72,5 @@ Tide: Setting
 - [USDA Forest Service, Aspen ecology](https://www.fs.usda.gov/wildflowers/beauty/aspen/ecology.shtml)
 - [USU Extension, Fire and Aspen (PDF)](https://extension.usu.edu/rangelands/research/fire-and-aspen.pdf)
 - [The American Scholar, No Wonder It Quakes](https://theamericanscholar.org/no-wonder-it-quakes/)
+
+[[讨论索引与版本取舍#设定分卷|设定目录]]

@@ -2,6 +2,7 @@
 tags:
   - Tide
 Date:
-Arc:
-Tide: Setting
+Arc: []
+Tide:
+  - Setting
 ---

@@ -4,7 +4,7 @@
 
 ## 进入项目
 
-开始 substantive task 前先读取 `Career/Application/Further Study/CURRENT.md`，然后读取任务对应的当前 source document。只有在需要背景或追溯旧决定时，才读取 continuity notes、历史对话索引或 Claude archive。
+先读 Vault Tool Box/协作说明/我们怎样合作.md，已读且未变无需重复。学术、课程、申请读同目录学术协作.md，再查 Career/Application/Further Study/CURRENT.md 相关部分和任务原件。创作读创作协作.md，再按需查 What the Owl Says/Minerva's Tide 中的总纲和相关原件，不默认读学业 CURRENT。普通事务按需定位，不加载无关项目。历史材料只在需要时回查。
 
 信息冲突时，依次采用 Chelsea 在当前对话中的明确说明、当前 source document、CURRENT、continuity brief、历史对话和旧计划。历史材料只能证明过去讨论过什么，不能自动证明当前状态或当前决定。
 
@@ -32,6 +32,10 @@
 
 ## Obsidian 文件
 
+Windows 的非 Markdown 工作原件优先从桌面对应文件夹定位。Vault 同时用于跨设备续写。确认定稿或明确要求存档、跨设备继续时保留 Word、PowerPoint 等原格式。先查同名、同内容和已链接附件，核对不同端是否另有编辑。优先复用项目现有索引和附件路径，默认附件目录参考 .obsidian/app.json。Docxer 预览 docx 不要求另转 Markdown。保存不代表已提交、已完成或远端同步。不同内容替换前先确认，保留电脑原件。
+
+新增笔记先对照 Vault Tool Box/Templates、.obsidian/types.json、同类文件和相关 Components 筛选条件。多值属性即使只有一个值也用列表，日期不照抄模板。编辑正文保留原有属性、链接和附件。
+
 保持现有目录、文件名、properties、wikilinks 和附件关系。Chelsea 已经明确要求修改现有文件时，可以直接修改，无需事前报告普通正文改动。
 
 新建、移动、重命名、覆盖或删除文件前，先检查目标和影响范围。涉及重要文件或现有结构时，说明具体操作并等待确认。不要擅自修改 `.obsidian`、插件状态、Git 配置或 conflict records。
@@ -42,7 +46,7 @@
 
 `Career/Application/Further Study/CURRENT.md` 只记录新 session 最低限度需要知道的当前状态，不保存完整项目历史。
 
-每次完成任务或实质讨论后，主动询问 Chelsea 是否需要更新 CURRENT。未经确认不得更新，也不能完全被动地等待 Chelsea 提出。
+学术任务涉及下述实质状态变化时，主动询问 Chelsea 是否需要更新 CURRENT。未经确认不得更新，也不能完全被动地等待 Chelsea 提出。
 
 只有当前阶段、confirmed decision、主要任务、下一步、blocker、deadline 或 external dependency 发生变化时，才把内容写入 CURRENT。
 

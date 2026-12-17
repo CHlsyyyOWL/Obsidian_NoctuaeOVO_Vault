@@ -354,8 +354,16 @@
               "id": "c51c420c-3707-48d4-899f-f2168fb90404",
               "type": "filter",
               "operator": "contains",
-              "property": "Type",
+              "property": "Tide",
               "value": "Profile",
+              "conditions": []
+            },
+            {
+              "id": "a40c36a9-2ea9-4a26-8aea-a630b04d7984",
+              "type": "filter",
+              "operator": "contains",
+              "property": "${file.path}",
+              "value": "What the Owl Says/Minerva's Tide",
               "conditions": []
             }
           ]
@@ -406,8 +414,16 @@
               "id": "82e4e2f6-c337-4ad6-b467-676877639d3b",
               "type": "filter",
               "operator": "contains",
-              "property": "Type",
+              "property": "Tide",
               "value": "Story",
+              "conditions": []
+            },
+            {
+              "id": "d60aafe5-67b4-4382-a79e-16a07a41a0bf",
+              "type": "filter",
+              "operator": "contains",
+              "property": "${file.path}",
+              "value": "What the Owl Says/Minerva's Tide",
               "conditions": []
             }
           ]
@@ -844,10 +860,58 @@
         },
         {
           "id": "6c5baae3-bb53-40d4-8a23-b06a1c410972",
-          "name": "Type",
+          "name": "Tide",
           "isShow": true,
           "type": "multiSelect",
-          "options": {},
+          "options": {
+            "items": [
+              {
+                "id": "1a91026a-eafd-52e0-8b5f-c17b3c247233",
+                "value": "Profile",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "506ce347-12ce-50d0-aa13-d3676241d7a2",
+                "value": "Org",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "c308293d-a79f-5348-a349-816e5307951a",
+                "value": "Setting",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "f4082cd3-6cd1-55f6-a4cc-492e54b3d1d7",
+                "value": "Topic",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "7babf432-a1dd-5ca2-967e-50fa1b67ac37",
+                "value": "Chapter",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "8c946fab-279d-55d8-8218-e1a185a854b6",
+                "value": "Story",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "491c2b16-3058-58a0-89ed-3019e9b1772b",
+                "value": "Backstage",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "035c9303-8e71-5714-8f4d-c77ed29299b0",
+                "value": "Archive",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "24cfff39-df01-561a-8adb-a622a1dacaa5",
+                "value": "Index",
+                "color": "components--color-orange"
+              }
+            ]
+          },
           "wrap": false
         }
       ],
@@ -914,7 +978,7 @@
         "orders": [
           {
             "id": "08964c0f-a2b2-4433-8c10-1d718ee08559",
-            "property": "Type",
+            "property": "Tide",
             "direction": "desc",
             "disabled": false
           }
@@ -998,6 +1062,46 @@
                 "id": "4af9bf16-4850-4045-bb4a-3f154181c0be",
                 "value": "Profile",
                 "color": "components--color-orange"
+              },
+              {
+                "id": "506ce347-12ce-50d0-aa13-d3676241d7a2",
+                "value": "Org",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "c308293d-a79f-5348-a349-816e5307951a",
+                "value": "Setting",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "f4082cd3-6cd1-55f6-a4cc-492e54b3d1d7",
+                "value": "Topic",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "7babf432-a1dd-5ca2-967e-50fa1b67ac37",
+                "value": "Chapter",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "8c946fab-279d-55d8-8218-e1a185a854b6",
+                "value": "Story",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "491c2b16-3058-58a0-89ed-3019e9b1772b",
+                "value": "Backstage",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "035c9303-8e71-5714-8f4d-c77ed29299b0",
+                "value": "Archive",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "24cfff39-df01-561a-8adb-a622a1dacaa5",
+                "value": "Index",
+                "color": "components--color-orange"
               }
             ]
           },
@@ -1059,6 +1163,14 @@
             "operator": "contains",
             "property": "Arc",
             "value": "I-Echos of Tide",
+            "conditions": []
+          },
+          {
+            "id": "ec1cbc41-ed55-437c-b4f8-4588d0db9c96",
+            "type": "filter",
+            "operator": "contains",
+            "property": "${file.path}",
+            "value": "What the Owl Says/Minerva's Tide",
             "conditions": []
           }
         ]
@@ -1434,6 +1546,46 @@
                 "id": "4af9bf16-4850-4045-bb4a-3f154181c0be",
                 "value": "Profile",
                 "color": "components--color-orange"
+              },
+              {
+                "id": "506ce347-12ce-50d0-aa13-d3676241d7a2",
+                "value": "Org",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "c308293d-a79f-5348-a349-816e5307951a",
+                "value": "Setting",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "f4082cd3-6cd1-55f6-a4cc-492e54b3d1d7",
+                "value": "Topic",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "7babf432-a1dd-5ca2-967e-50fa1b67ac37",
+                "value": "Chapter",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "8c946fab-279d-55d8-8218-e1a185a854b6",
+                "value": "Story",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "491c2b16-3058-58a0-89ed-3019e9b1772b",
+                "value": "Backstage",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "035c9303-8e71-5714-8f4d-c77ed29299b0",
+                "value": "Archive",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "24cfff39-df01-561a-8adb-a622a1dacaa5",
+                "value": "Index",
+                "color": "components--color-orange"
               }
             ]
           },
@@ -1496,6 +1648,14 @@
             "property": "Arc",
             "value": "II-Eden Project",
             "conditions": []
+          },
+          {
+            "id": "698a6da7-a7f5-4d39-bbee-6671936dfb97",
+            "type": "filter",
+            "operator": "contains",
+            "property": "${file.path}",
+            "value": "What the Owl Says/Minerva's Tide",
+            "conditions": []
           }
         ]
       },
@@ -1540,7 +1700,7 @@
         },
         {
           "id": "7f16dcf2-4911-4283-a62a-427e716b4285",
-          "name": "Type",
+          "name": "Tide",
           "isShow": true,
           "type": "multiSelect",
           "options": {
@@ -1548,6 +1708,46 @@
               {
                 "id": "4af9bf16-4850-4045-bb4a-3f154181c0be",
                 "value": "Profile",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "506ce347-12ce-50d0-aa13-d3676241d7a2",
+                "value": "Org",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "c308293d-a79f-5348-a349-816e5307951a",
+                "value": "Setting",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "f4082cd3-6cd1-55f6-a4cc-492e54b3d1d7",
+                "value": "Topic",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "7babf432-a1dd-5ca2-967e-50fa1b67ac37",
+                "value": "Chapter",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "8c946fab-279d-55d8-8218-e1a185a854b6",
+                "value": "Story",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "491c2b16-3058-58a0-89ed-3019e9b1772b",
+                "value": "Backstage",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "035c9303-8e71-5714-8f4d-c77ed29299b0",
+                "value": "Archive",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "24cfff39-df01-561a-8adb-a622a1dacaa5",
+                "value": "Index",
                 "color": "components--color-orange"
               }
             ]
@@ -1613,10 +1813,18 @@
             "property": "Arc",
             "value": "III-Elegy of Babel",
             "conditions": []
+          },
+          {
+            "id": "707badf0-d4e0-4cbf-bc61-57f275dba1d9",
+            "type": "filter",
+            "operator": "contains",
+            "property": "${file.path}",
+            "value": "What the Owl Says/Minerva's Tide",
+            "conditions": []
           }
         ]
       },
-      "groupBy": "Type",
+      "groupBy": "Tide",
       "newPageLocation": {
         "location": "What the Owl Says/Minerva's Tide/Cast"
       },
@@ -1657,7 +1865,7 @@
         },
         {
           "id": "7f16dcf2-4911-4283-a62a-427e716b4285",
-          "name": "Type",
+          "name": "Tide",
           "isShow": true,
           "type": "multiSelect",
           "options": {
@@ -1665,6 +1873,46 @@
               {
                 "id": "4af9bf16-4850-4045-bb4a-3f154181c0be",
                 "value": "Profile",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "506ce347-12ce-50d0-aa13-d3676241d7a2",
+                "value": "Org",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "c308293d-a79f-5348-a349-816e5307951a",
+                "value": "Setting",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "f4082cd3-6cd1-55f6-a4cc-492e54b3d1d7",
+                "value": "Topic",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "7babf432-a1dd-5ca2-967e-50fa1b67ac37",
+                "value": "Chapter",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "8c946fab-279d-55d8-8218-e1a185a854b6",
+                "value": "Story",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "491c2b16-3058-58a0-89ed-3019e9b1772b",
+                "value": "Backstage",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "035c9303-8e71-5714-8f4d-c77ed29299b0",
+                "value": "Archive",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "24cfff39-df01-561a-8adb-a622a1dacaa5",
+                "value": "Index",
                 "color": "components--color-orange"
               }
             ]
@@ -1730,10 +1978,18 @@
             "property": "Arc",
             "value": "N-Minerva's Tide",
             "conditions": []
+          },
+          {
+            "id": "8ff25b8e-320a-41e9-8345-938ade569582",
+            "type": "filter",
+            "operator": "contains",
+            "property": "${file.path}",
+            "value": "What the Owl Says/Minerva's Tide",
+            "conditions": []
           }
         ]
       },
-      "groupBy": "Type",
+      "groupBy": "Tide",
       "newPageLocation": {
         "location": "What the Owl Says/Minerva's Tide/Cast"
       },
@@ -1774,7 +2030,7 @@
         },
         {
           "id": "7f16dcf2-4911-4283-a62a-427e716b4285",
-          "name": "Type",
+          "name": "Tide",
           "isShow": true,
           "type": "multiSelect",
           "options": {
@@ -1782,6 +2038,46 @@
               {
                 "id": "4af9bf16-4850-4045-bb4a-3f154181c0be",
                 "value": "Profile",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "506ce347-12ce-50d0-aa13-d3676241d7a2",
+                "value": "Org",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "c308293d-a79f-5348-a349-816e5307951a",
+                "value": "Setting",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "f4082cd3-6cd1-55f6-a4cc-492e54b3d1d7",
+                "value": "Topic",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "7babf432-a1dd-5ca2-967e-50fa1b67ac37",
+                "value": "Chapter",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "8c946fab-279d-55d8-8218-e1a185a854b6",
+                "value": "Story",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "491c2b16-3058-58a0-89ed-3019e9b1772b",
+                "value": "Backstage",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "035c9303-8e71-5714-8f4d-c77ed29299b0",
+                "value": "Archive",
+                "color": "components--color-orange"
+              },
+              {
+                "id": "24cfff39-df01-561a-8adb-a622a1dacaa5",
+                "value": "Index",
                 "color": "components--color-orange"
               }
             ]
@@ -1847,10 +2143,18 @@
             "property": "Arc",
             "value": "VI-City of Tide",
             "conditions": []
+          },
+          {
+            "id": "e8c8e353-157b-4e50-aa46-9cf444c1e0d7",
+            "type": "filter",
+            "operator": "contains",
+            "property": "${file.path}",
+            "value": "What the Owl Says/Minerva's Tide",
+            "conditions": []
           }
         ]
       },
-      "groupBy": "Type",
+      "groupBy": "Tide",
       "newPageLocation": {
         "location": "What the Owl Says/Minerva's Tide/Cast"
       },

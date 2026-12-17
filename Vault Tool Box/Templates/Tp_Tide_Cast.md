@@ -2,8 +2,9 @@
 tags:
   - Tide
 Date:
-Arc:
-Tide: Profile
+Arc: []
+Tide:
+  - Profile
 ---
 # 档案信息
 

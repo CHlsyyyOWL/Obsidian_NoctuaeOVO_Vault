@@ -2,6 +2,7 @@
 tags:
   - Tide
 Date:
-Arc:
-Tide: Story
+Arc: []
+Tide:
+  - Story
 ---
